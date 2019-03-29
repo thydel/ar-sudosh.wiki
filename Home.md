@@ -8,7 +8,7 @@ We capture SSH sessions using sudo
 # How do we implement session audit logging
 
 We didn't found a simple and standard tool to fulfill this need (see
-[Links](Links.md)).
+[Links](Links)).
 
 Among the various way to capture SSH sessions to allow session audit
 logging we choose the way of [sudosh][] (Sudo Shell is a wrapper to
