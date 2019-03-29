@@ -1,3 +1,15 @@
+<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
+**Table of Contents**
+
+- [What are we doing](#what-are-we-doing)
+- [How do we implement session audit logging](#how-do-we-implement-session-audit-logging)
+- [Is this a bastion ?](#is-this-a-bastion-)
+- [What does the activation of sudosh means for you ?](#what-does-the-activation-of-sudosh-means-for-you-)
+- [Examples](#examples)
+- [Warning](#warning)
+
+<!-- markdown-toc end -->
+
 # What are we doing
 
 We capture SSH sessions using sudo
@@ -61,7 +73,7 @@ That amount to some simple steps
 
 No. The `sudosh` setup is installed on all nodes
 
-# What does activation of sudosh means for you ?
+# What does the activation of sudosh means for you ?
 
 - All your SSH sessions will be logged
 - All the input, output and tty io of your SSH session will be logged
