@@ -36,11 +36,12 @@ Using ansible [ar-sudosh][] role and [user-sudosh.yml][] play we
 deploy the session audit logging for all users on all nodes (specified
 from global configuration in private repo)
 
-That amount to some simple steps
+That amount (more or less) to some simple steps
 
 - Copy [sudosh.py][] in `/usr/local/bin/sudosh`
-- Change loging shell to whatever it was (typically `/bin/bash`) to
+- Change loging shell of users to whatever it was (typically `/bin/bash`) to
   `/usr/local/bin/sudosh`
+- Add a sudosh group and add users to the group
 - Add a sudo rule
 
 	```
